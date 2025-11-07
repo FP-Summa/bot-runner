@@ -1,0 +1,481 @@
+[ [ {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "wall",
+  "free" : false
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "wall",
+  "free" : false
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "wall",
+  "free" : false
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "wall",
+  "free" : false
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "wall",
+  "free" : false
+} ], [ {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "wall",
+  "free" : false
+}, {
+  "@type" : "wall",
+  "free" : false
+}, {
+  "@type" : "wall",
+  "free" : false
+}, {
+  "@type" : "wall",
+  "free" : false
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "wall",
+  "free" : false
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "wall",
+  "free" : false
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "wall",
+  "free" : false
+}, {
+  "@type" : "wall",
+  "free" : false
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "wall",
+  "free" : false
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "wall",
+  "free" : false
+}, {
+  "@type" : "free",
+  "free" : true
+} ], [ {
+  "@type" : "wall",
+  "free" : false
+}, {
+  "@type" : "wall",
+  "free" : false
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "wall",
+  "free" : false
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "wall",
+  "free" : false
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "wall",
+  "free" : false
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "wall",
+  "free" : false
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "wall",
+  "free" : false
+}, {
+  "@type" : "wall",
+  "free" : false
+} ], [ {
+  "@type" : "wall",
+  "free" : false
+}, {
+  "@type" : "wall",
+  "free" : false
+}, {
+  "@type" : "wall",
+  "free" : false
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "wall",
+  "free" : false
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "wall",
+  "free" : false
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "wall",
+  "free" : false
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "wall",
+  "free" : false
+}, {
+  "@type" : "wall",
+  "free" : false
+} ], [ {
+  "@type" : "wall",
+  "free" : false
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "wall",
+  "free" : false
+}, {
+  "@type" : "wall",
+  "free" : false
+}, {
+  "@type" : "wall",
+  "free" : false
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "wall",
+  "free" : false
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "wall",
+  "free" : false
+}, {
+  "@type" : "wall",
+  "free" : false
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "wall",
+  "free" : false
+} ], [ {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "wall",
+  "free" : false
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "wall",
+  "free" : false
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "wall",
+  "free" : false
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "wall",
+  "free" : false
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "wall",
+  "free" : false
+}, {
+  "@type" : "wall",
+  "free" : false
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "wall",
+  "free" : false
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "free",
+  "free" : true
+} ], [ {
+  "@type" : "wall",
+  "free" : false
+}, {
+  "@type" : "wall",
+  "free" : false
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "wall",
+  "free" : false
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "wall",
+  "free" : false
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "wall",
+  "free" : false
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "wall",
+  "free" : false
+}, {
+  "@type" : "wall",
+  "free" : false
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "wall",
+  "free" : false
+}, {
+  "@type" : "wall",
+  "free" : false
+}, {
+  "@type" : "free",
+  "free" : true
+} ], [ {
+  "@type" : "wall",
+  "free" : false
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "wall",
+  "free" : false
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "wall",
+  "free" : false
+}, {
+  "@type" : "wall",
+  "free" : false
+}, {
+  "@type" : "wall",
+  "free" : false
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "free",
+  "free" : true
+}, {
+  "@type" : "wall",
+  "free" : false
+}, {
+  "@type" : "wall",
+  "free" : false
+}, {
+  "@type" : "wall",
+  "free" : false
+}, {
+  "@type" : "free",
+  "free" : true
+} ] ]
